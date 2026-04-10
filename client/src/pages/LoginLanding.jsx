@@ -37,7 +37,10 @@ const LoginLanding = () => {
             </Link>
            ))}
         </div>
-      </div>
+        <div>
+          <p className='mt-12 text-center md:text-left text-sm text-slate-400'>@{new Date().getFullYear()}Nitesh Pandey  . All rights reserved.</p>
+        </div>
+      </div> 
       </div>
     </div>
   )
